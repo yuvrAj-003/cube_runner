@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5c2cf3d6653454001bae1d978ccf9da3
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - obstacle: {instanceID: 0}
+  - spawnPoint: {instanceID: 0}
+  - scoreText: {instanceID: 0}
+  - playButton: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
